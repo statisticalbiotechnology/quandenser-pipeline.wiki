@@ -1,24 +1,22 @@
 ### Overview
 * [Home][home]
 
-### Programs inside image
+### Singularity image
+* [Singularity][singularity]
+
+### The pipeline
+* [Nextflow][nextflow]
+
+### Programs used in the pipeline
 * [MSconvert][msconvert]
-* [Boxcar converter][boxcar-converter]
 * [Quandenser][quandenser]
 * [CRUX toolkit][crux-toolkit]
 * [Triqler][triqler]
-
-
-### Programs used for the pipeline and image
-* [Nextflow][nextflow]
-* [Singularity][singularity]
+* [Dependencies][dependencies]
 
 ### GUI
 * [Pyside2][pyside2]
 * [GUI pipeline][gui-pipeline]
-
-### MISC
-* [Command wrapper][command-wrapper]
 
 [home]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Home
 
@@ -27,7 +25,7 @@
 [boxcar-converter]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Boxcar-converter
 [quandenser]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Quandenser
 [triqler]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Triqler
-[command-wrapper]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Command-wrapper
+[dependencies]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Dependencies
 
 [nextflow]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Nextflow
 [singularity]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Singularity
