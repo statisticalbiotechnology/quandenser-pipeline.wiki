@@ -1,10 +1,10 @@
-### command_wrapper.py
+### [command_wrapper.py](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/command_wrapper.py)
 
 This script was very hacky way for the pipeline to handle some "unfixable" errors, which can happen in the underlying programs. The script mainly addresses the issues [#3](https://github.com/statisticalbiotechnology/quandenser-pipeline/issues/3) and [#23](https://github.com/statisticalbiotechnology/quandenser-pipeline/issues/23), which were issues which caused very severe problems in the pipeline.
 
 You can find the file [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/command_wrapper.py).
 
-### link_wine.sh
+### [link_wine.sh](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/link_wine.sh)
 
 This shell script makes it possible for any user to run wine and msconvert on any computer. The main problem with wine is that it links a wineconfig directory to a user and cannot be run if you are not root or that specific user, which make it impossible for any other user to run wine, even if you would do chmod 777. This makes a "multiuser" wine directory cumbersome to use. In the combination with Singularity read-only images and rootless executions (meaning you are executing the image as a user), we cannot simply ownership of the directory and bind it to the current user.
 
@@ -12,9 +12,12 @@ Now the solution to this problem is the shell script link_wine.sh. What it does 
 
 ### boxcar_converter.py
 
-The boxcar conversion script can be found [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/boxcar_converter.py). 
+The BoxCar acquisition method is a new way of generating MS1 data, by doing many and smaller MS1 scans with very high resolution. You can read more about it [here](https://www.nature.com/articles/s41592-018-0003-5.pdf). The 
 
-In the pipeline, the boxcar process is executed [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/ui/config/run_quandenser.nf#L148), if the user has enabled boxcar conversion in the tab "Edit workflow"
+
+The boxcar conversion script can be found [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/boxcar_converter.py).
+
+In the pipeline, the boxcar conversion process is executed [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/ui/config/run_quandenser.nf#L148), if the user has enabled boxcar conversion in the tab "Edit workflow"
 
 
 <details>
