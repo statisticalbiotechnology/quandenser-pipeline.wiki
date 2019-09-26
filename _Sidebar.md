@@ -15,7 +15,6 @@
 ### GUI
 * [Pyside2][pyside2]
 * [GUI pipeline][gui-pipeline]
-* [Replacing the GUI][gui-replace]
 
 [home]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Home
 
@@ -30,4 +29,3 @@
 
 [pyside2]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/PySide2
 [gui-pipeline]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/GUI-pipeline
-[gui-replace]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/GUI-replace
