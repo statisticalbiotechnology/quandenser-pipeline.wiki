@@ -7,6 +7,7 @@
 * [Boxcar converter][boxcar-converter]
 * [Quandenser][quandenser]
 * [Triqler][triqler]
+* [Command wrapper][command-wrapper)
 
 ### Programs used for the pipeline and image
 * [Nextflow][nextflow]
@@ -23,6 +24,7 @@
 [boxcar-converter]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Boxcar-converter
 [quandenser]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Quandenser
 [triqler]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Triqler
+[command-wrapper]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Command-wrapper
 
 [nextflow]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Nextflow
 [singularity]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Singularity
