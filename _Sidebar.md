@@ -1,18 +1,18 @@
-# Overview
+### Overview
 * [Home][home]
 
-# Programs inside image
+### Programs inside image
 * [MSconvert][msconvert]
 * [CRUX toolkit][crux-toolkit]
 * [Boxcar converter][boxcar-converter]
 * [Quandenser][quandenser]
 * [Triqler][triqler]
 
-# Programs used for the pipeline and image
+### Programs used for the pipeline and image
 * [Nextflow][nextflow]
 * [Singularity][singularity]
 
-# GUI
+### GUI
 * [Pyside2][pyside2]
 * [GUI pipeline][gui-pipeline]
 * [Replacing the GUI][gui-replace]
