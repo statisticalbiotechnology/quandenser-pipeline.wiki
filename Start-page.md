@@ -8,3 +8,5 @@ The wiki will contain information about:
 
 * How to the GUI works and how to modify or replace it.
 
+* And more
+
