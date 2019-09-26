@@ -1,1 +1,100 @@
 WIP
+
+
+<details>
+    <summary>QUANDENSER COMMANDS</summary>
+
+```
+Quandenser version 0.02.0, Build Date May 27 2019 14:51:11
+Copyright (c) 2015-17 Matthew The. All rights reserved.
+Written by Matthew The (matthew.the@scilifelab.se) in the
+School of Biotechnology at the Royal Institute of Technology in Stockholm.
+
+Usage:
+
+  quandenser -b <batch_file_list> -f <output_directory>
+
+Options:
+ -h
+ --help                                 Display this message
+ -b <filename>
+ --batch <filename>                     File with spectrum files to be processed 
+                                        in batch, one per line
+ -f <path>
+ --output-folder <path>                 Writable folder for output files 
+                                        (default: 'Quandenser_output')
+ -a <name>
+ --prefix <name>                        Output files will be prefixed as e.g. 
+                                        <prefix>.clusters_p10.tsv (default: 
+                                        'Quandenser')
+ -m <name>
+ --max-missing <name>                   Maximum number of missing values in the 
+                                        quantification row (default: numFiles / 
+                                        4)
+ -v <int>
+ --verbatim <int>                       Set the verbatim level (lowest: 0, 
+                                        highest: 5, default: 3).
+ -o <filename>
+ --spec-out <filename>                  Path to output file for the consensus 
+                                        spectra, the infix ".part<x>" will be 
+                                        added before the extension. All output 
+                                        file formats supported by ProteoWizard 
+                                        are valid (default: 
+                                        <output-folder>/consensus_spectra/<prefi
+                                        x>.consensus.ms2)
+ -t <value>
+ --percolator-test-fdr <value>          False discovery rate threshold for 
+                                        evaluating best cross validation result 
+                                        and reported end result (default: 0.02).
+ -F <value>
+ --percolator-train-fdr <value>         False discovery rate threshold to define 
+                                        positive examples in training. Set to 
+                                        testFDR if 0 (default: 0.02).
+ -M <value>
+ --dinosaur-memory <value>              Memory available for Dinosaur. String 
+                                        should consist of a number followed by a 
+                                        "G" for gigabytes or "M" for megabytes 
+                                        (default: 24000M).
+ -n <int>
+ --dinosaur-threads <int>               Maximum number of threads available for 
+                                        Dinosaur (default: 4).
+ -p <double>
+ --maracluster-pval-threshold <double>  Set log(p-value) threshold for 
+                                        MaRaCluster MS/MS clustering (default: 
+                                        -10.0).
+ -z <double>
+ --maracluster-mz-tol <double>          Mass tolerance for clustering fragment 
+                                        spectra with MaRaCluster in ppm 
+                                        (default: 20.0).
+ -P <double>
+ --align-mz-tol <double>                Mass tolerance for matching features 
+                                        between runs in ppm (default: 20.0).
+ -r <double>
+ --align-rtime-tol <double>             Retention time tolerance for matching 
+                                        feature between runs in number of 
+                                        standard deviations of the retention 
+                                        time alignment (default: 10.0).
+ -I <double>
+ --intensity-score-cut <double>         Intensity score ratio cut-off relative 
+                                        to the highest intensity score per 
+                                        cluster (lowest: 0.0, highest: 1.0, 
+                                        default: 0.5).
+ -l <double>
+ --ft-link-cut <double>                 Posterior error probability cut-off for 
+                                        matching features between runs (lowest: 
+                                        0.0, highest: 1.0, default: 0.25).
+ -c <int>
+ --ft-link-candidates <int>             Number of candidates to consider for 
+                                        matching features between runs (default: 
+                                        2).
+ -B <double>
+ --target-search-threshold <double>     Minimum posterior error probability for 
+                                        re-searching for a feature with a 
+                                        targeted search. Setting this to 1.0 
+                                        will cause the targeted search to be 
+                                        skipped (lowest: 0.0, highest: 1.0, 
+                                        default: 0.05).
+```
+
+</details>
+
