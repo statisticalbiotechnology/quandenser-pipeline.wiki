@@ -7,7 +7,7 @@
 * [Boxcar converter][boxcar-converter]
 * [Quandenser][quandenser]
 * [Triqler][triqler]
-* [Command wrapper][command-wrapper]
+
 
 ### Programs used for the pipeline and image
 * [Nextflow][nextflow]
@@ -16,6 +16,9 @@
 ### GUI
 * [Pyside2][pyside2]
 * [GUI pipeline][gui-pipeline]
+
+### MISC
+* [Command wrapper][command-wrapper]
 
 [home]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Home
 
