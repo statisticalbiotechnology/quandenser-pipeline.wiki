@@ -1,4 +1,6 @@
-Triqler is a combined identification and quantification error model of label-free protein quantification, written by Lukas Käll and Matthew The at ScilifeLab. It is used as the final analysis software, utilizing the output from Crux and Quandenser. The code for triqler can be found here: [Github repository](https://github.com/statisticalbiotechnology/triqler)
+Triqler is a combined identification and quantification error model of label-free protein quantification, written by Lukas Käll and Matthew The at ScilifeLab. It is used as the final analysis software, utilizing the output from Crux and Quandenser. The code for triqler can be found here: [Github repository](https://github.com/statisticalbiotechnology/triqler).
+
+In the pipeline, triqler is executed [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/ui/config/run_quandenser.nf#L473).
 
 The following text is from the help message of triqler and what commands you can add before you start a process in the "Advanced Settings" tab.
 
