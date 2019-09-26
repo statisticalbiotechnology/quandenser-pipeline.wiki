@@ -7,7 +7,7 @@
 * [Boxcar converter][boxcar-converter]
 * [Quandenser][quandenser]
 * [Triqler][triqler]
-* [Command wrapper][command-wrapper)
+* [Command wrapper][command-wrapper]
 
 ### Programs used for the pipeline and image
 * [Nextflow][nextflow]
