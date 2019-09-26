@@ -1,5 +1,8 @@
 The boxcar conversion script can be found [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/boxcar_converter.py).
 
+In the pipeline, the boxcar process is executed [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/ui/config/run_quandenser.nf#L148), if the user has enabled boxcar conversion in the tab "Edit workflow"
+
+
 <details>
     <summary>BOXCAR CONVERTER COMMANDS</summary>
 
