@@ -1,6 +1,6 @@
 Crux toolkit is an open-source mass spectrometry analysis toolkit used to analyse MS2 spectra. In the pipeline, 3 commands are used and can be modified in the "Advanced Settings" tab in the GUI.
 
-In the pipeline, all crux are executed [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/ui/config/run_quandenser.nf#L450).
+In the pipeline, all crux tools are executed [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/ui/config/run_quandenser.nf#L450).
 
 * crux tide-index: INFORMATION HERE
 * crux tide-search: INFORMATION HERE
