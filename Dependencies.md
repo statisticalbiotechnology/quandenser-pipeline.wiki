@@ -1,12 +1,18 @@
-* command_wrapper.py
+### command_wrapper.py
 
 This script was very hacky way for the pipeline to handle some "unfixable" errors, which can happen in the underlying programs. The script mainly addresses the issues [#3](https://github.com/statisticalbiotechnology/quandenser-pipeline/issues/3) and [#23](https://github.com/statisticalbiotechnology/quandenser-pipeline/issues/23), which were issues which caused very severe problems in the pipeline.
 
 You can find the file [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/command_wrapper.py).
 
-* boxcar_converter.py
+### link_wine.sh
 
-The boxcar conversion script can be found [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/boxcar_converter.py).
+This shell script makes it possible for any user to run wine and msconvert on any computer. The main problem with wine is that it links a wineconfig directory to a user and cannot be run if you are not root or that specific user, which make it impossible for any other user to run wine, even if you would do chmod 777. This makes a "multiuser" wine directory cumbersome to use. In the combination with Singularity read-only images and rootless executions (meaning you are executing the image as a user), we cannot simply ownership of the directory and bind it to the current user.
+
+Now the solution to this problem is the shell script link_wine.sh. What it does is that link_wine.sh is executes each time the image is opened (not when running the GUI) and deposits a directory in the computer's /tmp directory under the syntax wineprefix64_$USER/wineprefix64_$RANDOMHASH, where the random hash is 32 random characters. This directory is only 144 bytes in size, meaning even if you run thousands of files, the directory will only be a couple of MB and will be deleted automatically after a system reboot (or an automatic /tmp directory clear). What the directory contains are 6 files, which are symlinked to the wine directories inside the image. The WINEPREFIX variable (a variable pointing to the directory where all wine files are located) is then redirected to the directory where the generated symlinks are located instead and is specific for each Singularity instance, which is the reason the wineprefix links has to be remade each time. Now, since both the directory and the symlinks are generated _by the user_, which tricks wine into thinking you were the one who owns the wineconfig directory, since you are the owner of the directory. This circumvents the wine problem mentioned earlier where only the root and the user who generated the wineconfig can execute wine, any user who can start the image will then be owner of it's own instance of wine, being able to freely use any programs inside as non-root.
+
+### boxcar_converter.py
+
+The boxcar conversion script can be found [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/boxcar_converter.py). 
 
 In the pipeline, the boxcar process is executed [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/ui/config/run_quandenser.nf#L148), if the user has enabled boxcar conversion in the tab "Edit workflow"
 
