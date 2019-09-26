@@ -1,6 +1,10 @@
 Triqler is a combined identification and quantification error model of label-free protein quantification, written by Lukas Käll and Matthew The at ScilifeLab. It is used as the final analysis software, utilizing the output from Crux and Quandenser. The code for triqler can be found here: [Github repository](https://github.com/statisticalbiotechnology/triqler)
 
 The following text is from the help message of triqler and what commands you can add before you start a process in the "Advanced Settings" tab.
+
+<details>
+    <summary>TRIQLER COMMANDS</summary>
+
 ```
 Triqler version 0.3.0
 Copyright (c) 2018-2019 Matthew The. All rights reserved.
@@ -49,3 +53,4 @@ optional arguments:
                         Write raw data of fold change posteriors to the
                         specified file in TSV format. (default: )
 ```
+</details>
