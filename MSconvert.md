@@ -1,5 +1,3 @@
-MSconvert is a ...
-
 In the pipeline, msconvert is executed [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/ui/config/run_quandenser.nf#L125), and is executed through the command wrapper, which you can read about [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Dependencies).
 
 The following text is from the help message of msconvert and what commands you can add before you start a process in the "Advanced Settings" tab.
