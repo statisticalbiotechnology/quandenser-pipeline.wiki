@@ -19,3 +19,10 @@ The main idea of the GUI is that it pretty much is a "glorified config editor", 
 * [run_quandenser.nf](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/ui/config/run_quandenser.nf) This is the pipeline and this file is not edited, since it loads the information from nf.config.
 * [run_quandenser.sh](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/ui/config/run_quandenser.sh) This file executes the pipeline and loads everything. Note that both this file AND nf.config needs to have the same output path. 
 * [ui.config](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/ui/config/ui.config) This stores the UI information and state of the GUI between sessions.
+
+If you were to add a new GUI or replace it, the new GUI would need to do the following things for the pipeline to work when the user wants to run the pipeline in combination with the shell script:
+* Write exit code 0 to the PIPE file, to execute run_quandenser.sh
+* Change output path in [run_quandenser.sh](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/ui/config/run_quandenser.sh#L6) and [nf.config](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/ui/config/nf.config#L12) files It could be as simple as a text editor.
+* Create a batch file and link it in the [nf.config](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/ui/config/nf.config#L13) and add it to the path
+* Add a random key to [this line](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/ui/config/nf.config#L6) in nf.config, to prevent overlapping work directories.
+
