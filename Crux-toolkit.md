@@ -6,6 +6,8 @@ In the pipeline, all crux tools are executed [here](https://github.com/statistic
 * crux tide-search: INFORMATION HERE
 * crux percolator: INFORMATION HERE
 
+The following text are from the help messages from the the crux toolkit and what commands you can add before you start a process in the "Advanced Settings" tab.
+
 <details>
     <summary>CRUX TIDE-INDEX COMMANDS</summary>
 
