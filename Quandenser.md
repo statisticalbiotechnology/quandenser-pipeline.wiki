@@ -2,6 +2,7 @@ WIP
 
 In the pipeline, Quandenser is executed [here](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/ui/config/run_quandenser.nf#L184).
 
+The following text is from the help message of quandenser and what commands you can add before you start a process in the "Advanced Settings" tab.
 
 <details>
     <summary>QUANDENSER COMMANDS</summary>
