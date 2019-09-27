@@ -4,7 +4,7 @@
 ### Singularity image
 * [Singularity][singularity]
 
-### The pipeline
+### The Nextflow pipeline
 * [Nextflow][nextflow]
 
 ### Programs used in the pipeline
