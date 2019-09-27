@@ -15,7 +15,6 @@
 * [Dependencies][dependencies]
 
 ### GUI
-* [Pyside2][pyside2]
 * [GUI pipeline][gui-pipeline]
 
 [home]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Home
@@ -30,5 +29,4 @@
 [nextflow]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Nextflow
 [singularity]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Singularity
 
-[pyside2]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/PySide2
 [gui-pipeline]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/GUI-pipeline
