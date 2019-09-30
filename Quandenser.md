@@ -99,3 +99,11 @@ Options:
 
 </details>
 
+A modified Quandenser from [this branch](https://github.com/statisticalbiotechnology/quandenser/tree/quandenser-pipeline) is used inside the pipeline. It has been modified to be able to run some parts in parallel, aided by the Nextflow pipeline, by splitting up the parallelization into two parts. In the image below, these parts are hightlighted. In the pipeline, Quandenser is split up into 4 parts and quandenser_parallel_1 is the first part. In the image, the red ring at the left and is "fully" parallelizable, meaning each mzML file can be processed at the same time. The next part, quandenser_parallel_2 reads all files from quandenser_parallel_1 and runs it through Maracluster and the MS2 clustering, which is not run in parallel. quandenser_parallel_3 could only be "partially" parallelized, due to Quandenser uses a minimum spanning tree strategy to align the retention times of the different mass spectrometry runs, meaning it forms an internal dependency structure. However, at every level of the tree each branch can be processed independently, which we utilize in this part. quandenser_parallel_4 runs through the whole internal pipeline and builds the consensus spectra.
+
+![alt text](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/doc/thesis/pictures/quandenser-internal.png "Quandenser internal pipeline")
+
+
+To make this work in the pipeline, some measures had to be taken.
+
+quandenser_parallel_3 needs to work with a shared directory, so each process has access to all files the previous processes in the tree has created, thus quandenser_parallel_3 share a directory called `percolator_$RANDOMKEY` in the work directory (The random key is to be able to run several parallel processes, without interfering).
