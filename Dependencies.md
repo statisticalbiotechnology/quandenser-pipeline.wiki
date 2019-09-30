@@ -1,6 +1,6 @@
 ### [command_wrapper.py](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/command_wrapper.py)
 
-This script was very hacky way for the pipeline to handle some "unfixable" errors, which can happen in the underlying programs. The script mainly addresses the issues [#3](https://github.com/statisticalbiotechnology/quandenser-pipeline/issues/3) and [#23](https://github.com/statisticalbiotechnology/quandenser-pipeline/issues/23), which were issues which caused very severe problems in the pipeline.
+This script was very hacky way for the pipeline to handle some "unfixable" errors, which can happen in the underlying programs. The script mainly addresses the issues [#3](https://github.com/statisticalbiotechnology/quandenser-pipeline/issues/3) and [#23](https://github.com/statisticalbiotechnology/quandenser-pipeline/issues/23), which were issues causing very severe problems in the pipeline.
 
 ### [link_wine.sh](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/link_wine.sh)
 
