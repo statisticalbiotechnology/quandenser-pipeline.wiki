@@ -103,7 +103,4 @@ A modified Quandenser from [this branch](https://github.com/statisticalbiotechno
 
 ![alt text](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/doc/thesis/pictures/quandenser-internal.png "Quandenser internal pipeline")
 
-
-To make this work in the pipeline, some measures had to be taken.
-
-quandenser_parallel_3 needs to work with a shared directory, so each process has access to all files the previous processes in the tree has created, thus quandenser_parallel_3 share a directory called `percolator_$RANDOMKEY` in the work directory (The random key is to be able to run several parallel processes, without interfering).
+To read more about how to make the parallelization work in the pipeline, please look at the Nextflow wiki page.
