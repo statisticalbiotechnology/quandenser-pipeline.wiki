@@ -67,4 +67,4 @@ This zip file contains the proteowizard package for 32 bit Windows, which can co
 
 ### [quandenser-v0-02-linux-amd64.deb](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/dependencies/quandenser-v0-02-linux-amd64.deb)
 
-A modified Quandenser (the core of the pipeline) from [this branch](https://github.com/statisticalbiotechnology/quandenser/tree/quandenser-pipeline). It has been modified to be able to run some parts in parallel, aided by the Nextflow pipeline. More about it can be read on the "Nextflow" wiki page
+A modified Quandenser (the core of the pipeline) from [this branch](https://github.com/statisticalbiotechnology/quandenser/tree/quandenser-pipeline). It has been modified to be able to run some parts in parallel, aided by the Nextflow pipeline. More about it can be read on the "Quandenser" wiki page
