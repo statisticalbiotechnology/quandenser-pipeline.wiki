@@ -103,4 +103,4 @@ A modified Quandenser from [this branch](https://github.com/statisticalbiotechno
 
 ![alt text](https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/master/doc/thesis/pictures/quandenser-internal.png "Quandenser internal pipeline")
 
-To read more about how to make the parallelization work in the pipeline, please look at the Nextflow wiki page.
+To read more about how to make the parallelization work in the pipeline, please look at the [Nextflow wiki page](https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Nextflow/).
