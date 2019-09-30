@@ -2,7 +2,7 @@
 * [Home][home]
 
 ### Singularity image and the shell script
-* [Singularity and shell script][singularity]
+* [Singularity and shell script][singularity-and-shell]
 
 ### The Nextflow pipeline
 * [Nextflow][nextflow]
@@ -27,6 +27,6 @@
 [dependencies]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Dependencies
 
 [nextflow]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Nextflow
-[singularity_and_shell]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Singularity-and-the-shell-script
+[singularity-and-shell]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Singularity-and-the-shell-script
 
 [gui-pipeline]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/GUI-pipeline
