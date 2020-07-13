@@ -4,8 +4,8 @@ To run the pipeline:
 
 <body>
   <div class="header">
-  <img src="https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/dev/doc/wiki/Run_pipeline/1.PNG" align='center' width="600"/>
-  <img src="https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/dev/doc/wiki/Run_pipeline/2.PNG" align='center' width="600"/>
+  <img src="https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/dev/doc/wiki/Run_pipeline/1.PNG" align='center' width="500"/>
+  <img src="https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/dev/doc/wiki/Run_pipeline/2.PNG" align='center' width="500"/>
   </div>
 </body>
 <br/><br/>
