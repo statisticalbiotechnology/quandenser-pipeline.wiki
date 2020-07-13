@@ -40,6 +40,14 @@ Side-option. True is recommended (As much parallelization as possible). False mi
 
 4: Adjust "Advanced" settings if needed.
 
-WIP
+Publish:
+Copy the work files to the output directory
+
+Output directory label:
+If the output label is "run", if you do multiple runs in the same output directory, the pipeline will add successive runs in the output directory like "run_0" and "run_1" sharing the same work directory.
+
+
 
 <img src="https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/dev/doc/wiki/Run_pipeline/5.PNG" width="700" />
+
+5: When done, go back to the first tab and press "run". The files will then be added to the output directory. Note that the work directory needs to be manually deleted when done!!
