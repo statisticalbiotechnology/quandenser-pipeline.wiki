@@ -2,7 +2,7 @@
 * [Home][home]
 
 ### Tutorials
-
+* [Run the pipeline][run]
 * [Run on HPC clusters][hpc-run]
 
 ### Singularity image
@@ -35,4 +35,5 @@
 
 [gui-pipeline]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/GUI-pipeline
 
+[run]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Run-the-pipeline-(With-GUI)
 [hpc-run]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Run-on-HPC
