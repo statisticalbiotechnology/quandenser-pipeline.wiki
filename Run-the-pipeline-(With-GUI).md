@@ -4,8 +4,8 @@ To run the pipeline:
 
 <body>
   <div class="header">
-  <img src="https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/dev/doc/wiki/Run_pipeline/1.PNG" align='center' width="500"/>
-  <img src="https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/dev/doc/wiki/Run_pipeline/2.PNG" align='center' width="500"/>
+  <img src="https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/dev/doc/wiki/Run_pipeline/1.PNG" align='center' width="700"/>
+  <img src="https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/dev/doc/wiki/Run_pipeline/2.PNG" align='center' width="700"/>
   </div>
 </body>
 <br/><br/>
@@ -42,4 +42,4 @@ Side-option. True is recommended (As much parallelization as possible). False mi
 
 WIP
 
-<img src="https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/dev/doc/wiki/Run_pipeline/4.PNG" width="700" />
+<img src="https://github.com/statisticalbiotechnology/quandenser-pipeline/blob/dev/doc/wiki/Run_pipeline/5.PNG" width="700" />
