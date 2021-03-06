@@ -40,3 +40,5 @@
 
 [run]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Run-the-pipeline-(With-GUI)
 [hpc-run]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Run-on-HPC
+
+[development-instructions]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Development-instructions
