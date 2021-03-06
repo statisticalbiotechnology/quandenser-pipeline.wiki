@@ -21,6 +21,9 @@
 ### GUI
 * [GUI pipeline][gui-pipeline]
 
+### For developers
+* [Development instructions][development-instructions]
+
 [home]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/Home
 
 [msconvert]: https://github.com/statisticalbiotechnology/quandenser-pipeline/wiki/MSconvert
